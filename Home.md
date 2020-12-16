@@ -8,9 +8,9 @@ Firefox Geckodriver in "/usr/local/bin"
 
 --You need to download the geckodriver files, and place them in the /bin directory of your system.
 
-This is a work in prgress, and I will be adding support for Mac OSX and Windows soon.
+This is a work in progress, and I will be adding support for Mac OSX and Windows soon.
 
-I will also be adding support for Chrom, edge, and Safari in the future.
+I will also be adding support for Chrome, edge, and Safari in the future.
 
 Please feel free to take the code I have written, and edit to your hearts content!
 

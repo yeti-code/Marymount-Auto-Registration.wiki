@@ -6,7 +6,7 @@ python3
 
 Firefox Geckodriver in "/usr/local/bin"
 
---You need to download the geckodriver files, and place them in the /bin directory of your system.
+--You need to download the geckodriver files, and place them in the /usr/local/bin directory of your system.
 
 This is a work in progress, and I will be adding support for Mac OSX and Windows soon.
 
